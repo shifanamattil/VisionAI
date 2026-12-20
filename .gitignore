@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Model files
+*.pt
+*.pth
+*.safetensors
+*.onnx
+models/
+checkpoints/
+
+# Hugging Face cache
+.cache/
+.cache/huggingface/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
